@@ -12,7 +12,7 @@
 | **Établissement** | École Supérieure de Technologie, Université Mohammed Premier, Oujda |
 | **Année universitaire** | 2026/2027 |
 | **Réalisé par** | Bouyala Ouissam, Benchinech Safae |
-| **Encadrant** | Pr. Taha-Amine Miri |
+| **Demandé par** | Pr. Taha-Amine Miri |
 
 ---
 
@@ -340,4 +340,4 @@ Pima Indians Diabetes Database — National Institute of Diabetes and Digestive 
 
 ---
 
-*Projet réalisé par Bouyala Ouissam et Benchinech Safae, encadré par Pr. Taha-Amine Miri — EST Oujda, 2026/2027.*
+*Projet réalisé par Bouyala Ouissam et Benchinech Safae, demandé par Pr. Taha-Amine Miri — EST Oujda, 2026/2027.*
